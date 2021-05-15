@@ -1,7 +1,7 @@
-# Home
-# Content
+## Home
+## Content
 - Barks
 - Images
 - News Articles
-# Miscellaneous
+## Miscellaneous
 - FAQ

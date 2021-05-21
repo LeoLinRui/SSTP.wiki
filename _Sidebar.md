@@ -2,6 +2,6 @@
 ## Content
 - [Barks](https://github.com/LeoLinRui/SSTP/wiki/Barks)
 - [Images](https://github.com/LeoLinRui/SSTP/wiki/Images)
-- [News Articles](https://github.com/LeoLinRui/SSTP/wiki/News Articles)
+- [News Articles](https://github.com/LeoLinRui/SSTP/wiki/News-Articles)
 ## Miscellaneous
 - FAQ

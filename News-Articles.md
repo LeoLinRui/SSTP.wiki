@@ -1,0 +1,1 @@
+The news articles are generated using two language models trained on news articles from Fox News, Breitbart, National Review, CNN, Vox News, Buzz Feed. 
